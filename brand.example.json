@@ -1,0 +1,8 @@
+{
+  "display_name": "你的品牌名称",
+  "handle": "@your-handle",
+  "avatar_path": null,
+  "character_reference_path": "assets/brand/character-model-sheet.png",
+  "default_style": null,
+  "aspect_ratio": "3:4"
+}
