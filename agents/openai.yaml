@@ -1,0 +1,4 @@
+interface:
+  display_name: "夏哥研究室 · 小红书图文工厂"
+  short_description: "七种高质感风格，从文字稿到封面审核、多页制作与有序图片交付"
+  default_prompt: "使用 $xiaohongshu-visual-studio，把我的文字稿制作成小红书图文，先推荐风格并制作封面。"
